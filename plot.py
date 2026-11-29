@@ -79,7 +79,7 @@ def _(np, plt, x, y, y_true):
     ax.grid()
     ax.legend()
     ax.set_title("FIR low pass filter")
-    ax.set_xlim(0, len(x))
+    ax.set_xlim(-10, len(x))
     fig.savefig("waveform.png", dpi=100)
     fig
     return
