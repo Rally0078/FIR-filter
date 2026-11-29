@@ -5,6 +5,8 @@ build/
 dist/
 wheels/
 *.egg-info
+__marimo__/*
+!__marimo__/*.ipynb
 
 # Virtual environments
 .venv
